@@ -1,52 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=200&section=header&text=Muhammad%20Hamza&fontSize=48&fontColor=6CF90B&fontAlignY=38" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:143D0A&height=260&section=header&text=Muhammad%20Hamza&fontSize=58&fontColor=6CF90B&animation=fadeIn&fontAlignY=36&desc=Building%20Secure%20Enterprise%20Technology&descSize=18&descAlignY=56" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6CF90B&background=0D1117&center=true&vCenter=true&width=600&lines=Full-Stack+IT+Professional;AI+%7C+Blockchain+%7C+Cybersecurity;Enterprise+Web+%26+Mobile+Solutions" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6CF90B&center=true&vCenter=true&width=650&lines=Full-Stack+IT+Professional;AI+%26+Automation;Blockchain+Solutions;Cybersecurity+%26+Enterprise+Systems" alt="Typing animation" />
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Karachi,_Pakistan-0D1117?style=for-the-badge&logo=googlemaps&logoColor=6CF90B" alt="Karachi, Pakistan" />
+<img src="https://img.shields.io/badge/End--to--End_IT-6CF90B?style=for-the-badge" alt="End-to-End IT" />
 
 </div>
 
-<h2 align="center">About Me</h2>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" />
+
+<h2 align="center">⚡ About Me</h2>
 
 <p align="center">
-  I'm a <b>technology professional</b> based in Karachi, delivering secure, scalable,<br>
-  enterprise-grade digital solutions across the full IT lifecycle.
+  I turn complex business challenges into <b>secure, scalable and reliable</b> digital products,<br>
+  from the first idea through architecture, development and deployment.
 </p>
 
-<p align="center">
-  <i>Strategy • Architecture • Development • Deployment • Security</i>
-</p>
-
-<div align="center">
-<table>
+<table align="center">
   <tr>
-    <th align="left">Area</th>
-    <th align="left">What I Deliver</th>
+    <td align="center" width="33%">
+      <h3>🏢 Enterprise</h3>
+      Business platforms, APIs<br>and system architecture
+    </td>
+    <td align="center" width="33%">
+      <h3>🤖 AI</h3>
+      Intelligent features<br>and workflow automation
+    </td>
+    <td align="center" width="33%">
+      <h3>⛓️ Blockchain</h3>
+      Decentralized apps<br>and digital verification
+    </td>
   </tr>
   <tr>
-    <td><b>Enterprise Software</b></td>
-    <td>Business platforms, APIs and system architecture</td>
-  </tr>
-  <tr>
-    <td><b>Web &amp; Mobile</b></td>
-    <td>Next.js, Laravel, React Native and Flutter applications</td>
-  </tr>
-  <tr>
-    <td><b>AI &amp; Automation</b></td>
-    <td>Intelligent features and workflow automation</td>
-  </tr>
-  <tr>
-    <td><b>Blockchain</b></td>
-    <td>Decentralized applications and digital verification</td>
-  </tr>
-  <tr>
-    <td><b>Cybersecurity</b></td>
-    <td>Secure design and application hardening</td>
+    <td align="center">
+      <h3>🔐 Security</h3>
+      Secure design and<br>application hardening
+    </td>
+    <td align="center">
+      <h3>🌐 Web</h3>
+      Fast applications with<br>Next.js and Laravel
+    </td>
+    <td align="center">
+      <h3>📱 Mobile</h3>
+      Apps with Flutter<br>and React Native
+    </td>
   </tr>
 </table>
-</div>
 
-<h2 align="center">Tech Stack</h2>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" />
+
+<h2 align="center">🛠️ Tech Stack</h2>
 
 <div align="center">
 
@@ -62,4 +69,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=6CF90B&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:143D0A,100:6CF90B&height=120&section=footer" width="100%" />
