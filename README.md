@@ -6,18 +6,47 @@
 
 </div>
 
-## 👨‍💻 About Me
+<h2 align="center">About Me</h2>
 
-I design, build and secure enterprise-grade digital systems, handling IT end to end, from architecture and development to security and growth.
+<p align="center">
+  I'm a <b>technology professional</b> based in Karachi, delivering secure, scalable,<br>
+  enterprise-grade digital solutions across the full IT lifecycle.
+</p>
 
-- 🏢 **Enterprise Solutions:** Scalable platforms, APIs and business systems
-- 🤖 **AI & Automation:** AI-powered features and automated workflows
-- ⛓️ **Blockchain:** Decentralized applications and digital verification
-- 🔐 **Cybersecurity:** Secure architecture and application hardening
-- 📱 **Web & Mobile:** Next.js, Laravel, React Native and Flutter
-- 📍 Karachi, Pakistan
+<p align="center">
+  <i>Strategy • Architecture • Development • Deployment • Security</i>
+</p>
 
-## 🛠️ Tech Stack
+<div align="center">
+<table>
+  <tr>
+    <th align="left">Area</th>
+    <th align="left">What I Deliver</th>
+  </tr>
+  <tr>
+    <td><b>Enterprise Software</b></td>
+    <td>Business platforms, APIs and system architecture</td>
+  </tr>
+  <tr>
+    <td><b>Web &amp; Mobile</b></td>
+    <td>Next.js, Laravel, React Native and Flutter applications</td>
+  </tr>
+  <tr>
+    <td><b>AI &amp; Automation</b></td>
+    <td>Intelligent features and workflow automation</td>
+  </tr>
+  <tr>
+    <td><b>Blockchain</b></td>
+    <td>Decentralized applications and digital verification</td>
+  </tr>
+  <tr>
+    <td><b>Cybersecurity</b></td>
+    <td>Secure design and application hardening</td>
+  </tr>
+</table>
+</div>
+
+<h2 align="center">Tech Stack</h2>
 
 <div align="center">
 
