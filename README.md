@@ -33,6 +33,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/immuhammad-hamza/">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=6CF90B" alt="Connect on LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-6CF90B?style=for-the-badge&logo=linkedin&logoColor=000000" alt="Connect on LinkedIn" />
   </a>
 </p>
