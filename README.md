@@ -1,53 +1,38 @@
-
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=160&text=Muhammad%20Hamza&fontSize=48&fontColor=6CF90B&fontAlignY=40&desc=Engineering%20Secure%20Digital%20Systems&descSize=16&descAlignY=68" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:143D0A&height=240&section=header&text=Muhammad%20Hamza&fontSize=58&fontColor=6CF90B&animation=fadeIn&fontAlignY=36&desc=Building%20Secure%20Enterprise%20Technology&descSize=18&descAlignY=56" width="100%" alt="Muhammad Hamza" />
 
-  **Software Engineering · Enterprise IT · Cybersecurity**
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1500&color=6CF90B&center=true&vCenter=true&width=650&lines=Full-Stack+IT+Professional;AI+%26+Intelligent+Automation;Blockchain+Solutions;Cybersecurity+%26+Enterprise+Systems" alt="Professional Expertise" />
 
-  AI & Automation / Blockchain / Full-Stack Development
+  <br><br>
 
-  <sub>Karachi, Pakistan · Building for a Global Market</sub>
+  <img src="https://img.shields.io/badge/Karachi%2C%20Pakistan-0D1117?style=for-the-badge&logo=googlemaps&logoColor=6CF90B" alt="Karachi, Pakistan" />
+  <img src="https://img.shields.io/badge/End--to--End%20IT%20Solutions-6CF90B?style=for-the-badge&labelColor=0D1117" alt="End-to-End IT Solutions" />
 
 </div>
 
----
+<br>
 
-### About
+<h2 align="center">Tech Stack</h2>
 
-I build secure, scalable, and reliable digital solutions for businesses.
-
-My work focuses on software engineering, enterprise systems, 
-intelligent automation, and modern technology infrastructure.
-
-### Core Expertise
-
-- Enterprise Software & Digital Solutions
-- Full-Stack & Mobile Application Development
-- Cybersecurity & Secure Architecture
-- AI Integration & Business Automation
-- Blockchain Solutions
-
-### Technology Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,flutter,dart,php,laravel,mysql,git&theme=dark" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,flutter,dart,ts,php,laravel,mysql,git&perline=9" alt="Next.js, React, Flutter, Dart, TypeScript, PHP, Laravel, MySQL, Git" />
 </p>
 
----
+<br>
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" alt="" />
 
-  <sub>Most of my professional work is maintained in private repositories.</sub>
+<br>
 
-  <br><br>
+<p align="center">
+  <strong>Most of my work is maintained in private repositories.</strong>
+  <br>
+  For professional inquiries, collaborations, and business opportunities, connect with me on LinkedIn.
+</p>
 
+<p align="center">
   <a href="https://www.linkedin.com/in/immuhammad-hamza/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=6CF90B" />
+    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=6CF90B" alt="Connect on LinkedIn" />
   </a>
-
-  <br><br>
-
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=3" width="100%" />
-
-</div>
+</p>
