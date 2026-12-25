@@ -14,69 +14,25 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" />
 
 <h2 align="center">
-  <img src="https://api.iconify.design/mdi/lightning-bolt.svg?color=%236CF90B" width="28" alt="" /> About Me
-</h2>
-
-<p align="center">
-  I turn complex business challenges into <b>secure, scalable and reliable</b> digital products,<br>
-  from the first idea through architecture, development and deployment.
-</p>
-
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <img src="https://api.iconify.design/mdi/office-building.svg?color=%236CF90B" width="48" alt="Enterprise" />
-      <h3>Enterprise</h3>
-      Business platforms, APIs<br>and system architecture
-    </td>
-    <td align="center" width="33%">
-      <img src="https://api.iconify.design/mdi/robot.svg?color=%236CF90B" width="48" alt="AI" />
-      <h3>AI</h3>
-      Intelligent features<br>and workflow automation
-    </td>
-    <td align="center" width="33%">
-      <img src="https://api.iconify.design/mdi/cube-outline.svg?color=%236CF90B" width="48" alt="Blockchain" />
-      <h3>Blockchain</h3>
-      Decentralized apps<br>and digital verification
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="https://api.iconify.design/mdi/shield-lock.svg?color=%236CF90B" width="48" alt="Security" />
-      <h3>Security</h3>
-      Secure design and<br>application hardening
-    </td>
-    <td align="center">
-      <img src="https://api.iconify.design/mdi/web.svg?color=%236CF90B" width="48" alt="Web" />
-      <h3>Web</h3>
-      Fast applications with<br>Next.js and Laravel
-    </td>
-    <td align="center">
-      <img src="https://api.iconify.design/mdi/cellphone.svg?color=%236CF90B" width="48" alt="Mobile" />
-      <h3>Mobile</h3>
-      Apps with Flutter<br>and React Native
-    </td>
-  </tr>
-</table>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" />
-
-<h2 align="center">
   <img src="https://api.iconify.design/mdi/tools.svg?color=%236CF90B" width="28" alt="" /> Tech Stack
 </h2>
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,flutter,dart,ts,php,laravel,mysql,git&perline=9" alt="Next.js, React, Flutter, Dart, TypeScript, PHP, Laravel, MySQL, Git" />
+</p>
 
-![Next.js](https://img.shields.io/badge/Next.js-0D1117?style=for-the-badge&logo=nextdotjs&logoColor=6CF90B)
-![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=6CF90B)
-![React Native](https://img.shields.io/badge/React_Native-0D1117?style=for-the-badge&logo=react&logoColor=6CF90B)
-![Flutter](https://img.shields.io/badge/Flutter-0D1117?style=for-the-badge&logo=flutter&logoColor=6CF90B)
-![TypeScript](https://img.shields.io/badge/TypeScript-0D1117?style=for-the-badge&logo=typescript&logoColor=6CF90B)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=6CF90B)
-![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=6CF90B)
-![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=6CF90B)
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=6CF90B)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=6CF90B&height=2" width="100%" />
 
-</div>
+<p align="center">
+  <img src="https://api.iconify.design/mdi/lock.svg?color=%236CF90B" width="22" alt="" />
+  <b>Most of my projects are in private repositories.</b><br>
+  The best way to reach me is on LinkedIn.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/immuhammad-hamza/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" />
+  </a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:143D0A,100:6CF90B&height=120&section=footer" width="100%" />
